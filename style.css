@@ -1,0 +1,227 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+ html, body {
+    background-color: black !important;
+    min-height: 100%;
+}
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    text-align: center;
+    color: cyan;
+    border-bottom: 1px solid cyan;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+h2 {
+    color: palevioletred;
+    font-size: 30px;
+    text-align: center;
+}
+.img-container{
+    position: relative;
+    width: 100%;
+}
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.img-text{
+    position: absolute;
+    top: 50%;
+    left: 15%;
+    transform: translate(-50%, -50%);
+    text-align: left;
+}
+.container-nav{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+  justify-content: space-evenly;
+    background-color: rgb(119, 28, 58);
+    font-size: 25px;
+    position:fixed;
+    z-index: 100;
+    width: 100%;
+    top: 0;
+    left: 0;   
+}
+.container-nav a{
+    color: paleturquoise;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+.container-nav a:hover{
+    transform: scale(1.5);
+    color: paleturquoise;
+    font-family: fantasy;
+
+}
+.main-layout{
+    display: flex;
+    flex-direction: row;
+    align-items:flex-start;
+    gap: 20px;
+}
+.container-side{
+    display: flex;
+    flex:0 0 20%;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 20px 20px;
+    background-color: black;
+    color: brown;
+    gap: 20px;
+    border-right: 2px double palevioletred;
+    position: sticky;
+    top: 20px;
+}
+.container-content{
+    flex: 80%;
+    background-color: black;
+    color: crimson;
+}
+.container-side a{
+    text-decoration: none;
+    font-size: 30px;
+    color: palevioletred;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+
+.container-side a:hover{
+    transform: scale(1.5);
+    color: paleturquoise;
+    font-family: fantasy;
+    text-shadow: 0 0 5px palevioletred;
+}
+.nexus-p{
+    color: paleturquoise;
+    font-size: 30px;
+    font-weight: 100;
+    text-align: center;
+    text-autospace: initial;
+}
+.nexus-abouthead{
+    color: rgb(183, 115, 18);
+    font-size: 50px;
+    font-family: cursive;
+    font-weight: 200;
+    border-bottom: 2px double palevioletred;
+    margin-bottom: 2px;
+
+}
+.img-p{
+    z-index: 1;
+    color: aliceblue;
+    font-family: fantasy;
+    font-size: 100px;
+}
+.stats-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.stats-card{
+    flex: 1 2 250px;
+    max-width: 300px;
+    background-color: rgb(16, 60, 96);
+    color: cyan;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 2px cyan;
+}
+section{
+    margin-bottom: 80px;
+}
+.mission-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+
+}
+.mission-card{
+    flex: 0 0 calc(50% - 25px / 2);
+    min-width: 0;
+    box-sizing: border-box;
+    max-width: 1000px;
+    background-color: rgb(16, 60, 96);
+    color: cyan;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 6px 6px 10px cyan;
+    transition: transform 0.3s ease;
+}
+.mission-card img{
+    width: 100%;
+    max-width: 1000px;
+}
+.mission-card:hover{
+    transform: scale(1.1);
+}
+.objective-p{
+    color: palevioletred;
+    font-family: cursive;
+    font-size: 30px;
+    word-spacing: 3px;
+}
+.container-side {
+    padding-top: 30px;
+}
+
+.container-nav {
+    margin-bottom: 30px;
+}
+@media (max-width: 768px) {
+
+    .main-layout {
+        flex-direction: column;
+    }
+
+    .container-side {
+        position: static;
+        width: 100%;
+        flex: none;
+        flex-direction: row;
+        flex-wrap: wrap;
+        border-right: none;
+        border-bottom: 2px solid palevioletred;
+    }
+
+    .container-content {
+        width: 100%;
+    }
+
+    .mission-card {
+        flex: 0 0 100%;
+    }
+
+    .stats-card {
+        flex: 1 1 100%;
+    }
+
+    .img-p {
+        font-size: 35px;
+    }
+
+    .nexus-p {
+        font-size: 17px;
+    }
+
+    .nexus-abouthead {
+        font-size: 32px;
+    }
+}
+section {
+    scroll-margin-top: 100px;
+}
