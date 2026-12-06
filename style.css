@@ -183,6 +183,11 @@ section{
     margin-bottom: 30px;
 }
 @media (max-width: 768px) {
+     img{
+        width: 100%;
+        display: block;
+    
+    }
 
     .main-layout {
         flex-direction: column;
